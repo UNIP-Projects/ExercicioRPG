@@ -1,0 +1,14 @@
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\bin\Debug\net8.0\Rpg.exe
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\bin\Debug\net8.0\Rpg.deps.json
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\bin\Debug\net8.0\Rpg.runtimeconfig.json
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\bin\Debug\net8.0\Rpg.dll
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\bin\Debug\net8.0\Rpg.pdb
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\obj\Debug\net8.0\Rpg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\obj\Debug\net8.0\Rpg.AssemblyInfoInputs.cache
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\obj\Debug\net8.0\Rpg.AssemblyInfo.cs
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\obj\Debug\net8.0\Rpg.csproj.CoreCompileInputs.cache
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\obj\Debug\net8.0\Rpg.dll
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\obj\Debug\net8.0\refint\Rpg.dll
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\obj\Debug\net8.0\Rpg.pdb
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\obj\Debug\net8.0\Rpg.genruntimeconfig.cache
+C:\Users\extre\OneDrive\Desktop\rpg\Rpg\obj\Debug\net8.0\ref\Rpg.dll
